@@ -9,7 +9,7 @@ tags:
   - Life
 ---
 
-# Werid timeline
+# heyy
 
 As i am writing this, i am in my kitten-chen making some old school coffee.
 Its been a while since i have felt somewhat free. So i thought i might write something down.
