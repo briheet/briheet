@@ -24,5 +24,7 @@ export default defineConfig({
   },
   site: "https://www.briheet.com",
   base: "/",
+  // The site CSS is ~16 KB. Inlining it saves a render-blocking round trip on cold mobile connections.
+  build: { inlineStylesheets: "always" },
   trailingSlash: "ignore",
 });
