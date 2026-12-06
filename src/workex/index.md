@@ -7,7 +7,14 @@ This page includes my work experience over time. This is in latest-to-oldest ord
 
 ## Invideo
 
-**Place**: Mumbai, India
+**Place**: Mumbai, India \
+**Type**: Full time \
+**Timeline**: Sept 2026 - Present \
+**Position**: Software Engineer
+**Work**:
+
+- Inference on diffusion models. Performance stuff
+- Editor, mcp, agents, evals
 
 ## Cozy.Art
 
